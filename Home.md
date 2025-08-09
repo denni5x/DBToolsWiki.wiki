@@ -1,7 +1,7 @@
 # DBTools - A mod for Axiom by denni5x
 
 <p align="center">
-  <img src="[media/icon.png](https://github.com/denni5x/DBToolsDist/blob/main/media/icon.png)" />
+![icon](https://github.com/denni5x/DBToolsDist/blob/main/media/icon.png)
 </p>
 
 ## Features:
