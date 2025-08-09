@@ -4,7 +4,7 @@
   <img src="https://raw.githubusercontent.com/denni5x/DBToolsDist/refs/heads/main/media/icon.png" />
 </p>
 
-## Features:
+## Features
 
 DBTools is a mod for Axiom that provides various tools to enhance the build experience. It includes the following features:
 - **Place Tool**: A tool to place blueprints in you world and auto rotating them according to the targeted block face.
