@@ -4,7 +4,7 @@
   <img src="https://raw.githubusercontent.com/denni5x/DBToolsDist/refs/heads/main/media/icon.png" />
 </p>
 
-##Links
+## Links
 - Wiki: https://dennisbuilds.gitbook.io/dbtools/
 - DBTools Modrinth: https://modrinth.com/mod/dbtools
 - Twitter: https://x.com/dennisbuilds
